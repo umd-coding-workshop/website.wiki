@@ -1,6 +1,8 @@
 # UMD Libraries Coding Workshop 
 
-[Coding Workshop on Github](https://github.com/umd-coding-workshop) | [CodeAcademy](http://www.codecademy.com/)
+[Coding Workshop on Github](https://github.com/umd-coding-workshop) | [CodeAcademy](http://www.codecademy.com/)  
+
+[Meeting Schedule](./Meeting-Schedule) | [Useful Links](./Useful-Links)
 
 ### Hacking the Shell
 
