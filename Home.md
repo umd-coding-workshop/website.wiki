@@ -1,6 +1,6 @@
-####_Hacking the Shell_
+# UMD Libraries Coding Workshop 
 
-### Welcome to the Coding Workshop
+### Hacking the Shell
 
 The coding workshop will provide a forum and a gathering space for library staff interested in coding/computer programming. It will be part support group, part learning experience, and part discussion forum. You need no experience whatsoever to participate.
 
