@@ -1,5 +1,7 @@
 # UMD Libraries Coding Workshop 
 
+[Coding Workshop on Github](https://github.com/umd-coding-workshop) | [CodeAcademy](http://www.codecademy.com/)
+
 ### Hacking the Shell
 
 The coding workshop will provide a forum and a gathering space for library staff interested in coding/computer programming. It will be part support group, part learning experience, and part discussion forum. You need no experience whatsoever to participate.
