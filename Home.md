@@ -4,7 +4,7 @@
 
 [Meeting Schedule](./wiki/Meeting-Schedule) | [Useful Links](./wiki/Useful-Links) | [Project Ideas](./wiki/Project-Ideas)
 
-[Agenda for First Meeting](./wiki/Agendas)
+[Agenda for First Meeting](Agendas)
 
 ### Hacking the Shell
 
