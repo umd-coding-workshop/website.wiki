@@ -4,6 +4,8 @@
 
 [Meeting Schedule](./wiki/Meeting-Schedule) | [Useful Links](./wiki/Useful-Links) | [Project Ideas](./wiki/Project-Ideas)
 
+[Agenda for First Meeting](./wiki/Agendas)
+
 ### Hacking the Shell
 
 The coding workshop will provide a forum and a gathering space for library staff interested in coding/computer programming. It will be part support group, part learning experience, and part discussion forum. You need no experience whatsoever to participate.
