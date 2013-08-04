@@ -39,3 +39,22 @@ McKeldin 6107
 * There's also a workspace so you can try things on your own
 * Other languages available for those interested
 * "After School Coding" group and other groups may be of interest
+
+### Github and the Web Page
+
+* Github. A place to share code, keep track of versions, collaborate on projects, etc.
+* Using as the homepage for the group as well
+* Will talk more about it as we progress
+* For now, get an account
+* You can contribute to the Wiki (Do we add everyone to the organization? Or have people fork and send pull requests? I'm guessing the former...)
+* A page for project ideas
+* A page for links (has some stuff already--additional stuff on Python, ALA Code Year Support Group, thoughts on learning code)
+* Eventually, can share code
+* A page for resources we might want to use (thinking, Aleph X-Services documentation, Libguides info on remote scripts and JS, whatever else)
+
+### Next Steps
+
+* Determine interest and availability
+* Doodle poll
+* Get Codeacademy and Github accounts, Star the UMD Coding Workshop Organization/Follow the Web Site repo?)
+* What else???
