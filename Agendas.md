@@ -3,7 +3,8 @@
 ### Where and When
   
 Thursday, August 8, 3:00-4:00  
-McKeldin 6107
+McKeldin 6107  
+[Join with Adobe Connect](https://webmeeting.umd.edu/r9trew27gwq/)
 
 ### Introduction
 
