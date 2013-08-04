@@ -12,30 +12,30 @@ McKeldin 6107
 
 ### Format and What We'll Be Doing
 
-*CodeAcademy Lessons
-**Some work at home, some work during workshop
-**Bring questions, ideas, problems to workshop
-**Pace is TBD and will be set by participants
+* CodeAcademy Lessons
+    * Some work at home, some work during workshop
+    * Bring questions, ideas, problems to workshop
+    * Pace is TBD and will be set by participants
 
-*Python
-**Why??
-**Popular choice among humanists, hobbyists, non-programmers (but also real programmers?)
-**Reasonably easy to learn but also flexible and powerful
-**Well, you just gotta choose *somewhere* to start!
+* Python
+    * Why??
+    * Popular choice among humanists, hobbyists, non-programmers (but also real programmers?)
+    * Reasonably easy to learn but also flexible and powerful
+    * Well, you just gotta choose *somewhere* to start!
 
-*Eventually, move away from CodeAcademy to begin work on real-world projects
-**Will discuss IDEs, hosting, Cloud9, PythonNotebook...
-**Small groups may form around specific projects
+* Eventually, move away from CodeAcademy to begin work on real-world projects
+    * Will discuss IDEs, hosting, Cloud9, Python Notebook...
+    * Small groups may form around specific projects
 
-*Other stuff
-**Maybe some guest speakers
-**Presentations of work in progress once we have something
-**We'll see where we end up
+* Other stuff
+    * Maybe some guest speakers
+    * Presentations of work in progress once we have something
+    * We'll see where we end up
 
 ### Introduction to CodeAcademy
 
-*Have participants create accounts if they have not done so already
-*Show CodeAcademy, demo the beginning of a lesson
-*There's also a workspace so you can try things on your own
-*Other languages available for those interested
-*"After School Coding" group and other groups may be of interest
+* Have participants create accounts if they have not done so already
+* Show CodeAcademy, demo the beginning of a lesson
+* There's also a workspace so you can try things on your own
+* Other languages available for those interested
+* "After School Coding" group and other groups may be of interest
