@@ -34,4 +34,9 @@ The following are links that may be useful to workshop participants.
 
 ### Thoughts on Learning Programming
 
-[Success in Introductory Programming](http://computinged.wordpress.com/2013/08/05/success-in-introductory-programming-what-works/)   
+[Learning to Program](http://stephenramsay.us/2012/06/10/learning-to-program/)   
+[Learning to Make the Internets](http://www.andymboyle.com/2011/07/11/learning-to-make-the-internets-a-journalists-guide/)   
+[Seven things you should know if you're starting out programming](http://www.guardian.co.uk/info/developer-blog/2011/oct/07/programming-developer-journalist)   
+[Success in Introductory Programming](http://computinged.wordpress.com/2013/08/05/success-in-introductory-programming-what-works/)      
+[Longer Version of the Above](https://dl.dropboxusercontent.com/u/2635522/Success-at-introCS-SUBMITTED.pdf)
+
