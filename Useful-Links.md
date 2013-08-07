@@ -31,3 +31,7 @@ The following are links that may be useful to workshop participants.
 [ALA CodeYear Interest Group](http://connect.ala.org/node/167971)  
 [Twitter Group for CatCode](https://twitter.com/slmcdanold/catcode)  
 [Tips for Everyone Doing CodeYear](http://acrl.ala.org/techconnect/?p=167)
+
+### Thoughts on Learning Programming
+
+[Success in Introductory Programming](http://computinged.wordpress.com/2013/08/05/success-in-introductory-programming-what-works/)   
