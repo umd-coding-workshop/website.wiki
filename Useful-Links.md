@@ -40,3 +40,11 @@ The following are links that may be useful to workshop participants.
 [Success in Introductory Programming](http://computinged.wordpress.com/2013/08/05/success-in-introductory-programming-what-works/)      
 [Longer Version of the Above](https://dl.dropboxusercontent.com/u/2635522/Success-at-introCS-SUBMITTED.pdf)
 
+
+### Why code, librarians and coding, success stories   
+
+["Librarians and Code Year" *Reference & User Services Quarterly*](https://bit.ly/1bDjVL5)   
+["2012: The Year Code Broke" *Public Libraries Online*](http://publiclibrariesonline.org/2012/10/2012-the-year-code-broke)   
+["Cracking the Code: Librarians Acquiring Essential Coding Skills" *The Digital Shift*](http://www.thedigitalshift.com/2013/03/software/cracking-the-code/)   
+["Cracking the Code" *Library Journal*](http://bit.ly/1bGI3w5)   
+["Why Librarians Should Learn Python"](http://andromedayelton.com/blog/2012/08/28/why-should-librarians-learn-python-a-better-answer)
