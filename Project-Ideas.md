@@ -8,3 +8,6 @@ Problem: In 2001, a friend and I started a website called the [Sugar Quill](http
 
 #### ISBN reader and catalog lookup tool for Zotero/iPhone
 I'd like to have an app that would use the iPhone's camera to read ISBNs from books, automatically look them up using LOC's catalog API, and import the catalog record into Zotero. Parts of this already exist, so it might not be as difficult as it sounds.
+
+#### Create Graph: Manipulate data on spread sheet to generate desirable graph and reports.  Madhu
+
