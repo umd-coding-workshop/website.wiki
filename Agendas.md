@@ -1,3 +1,15 @@
+## Second Meeting (TBD)
+
+### Review homework from previous meeting
+
+* create github account
+* find the UMD Libraries Coding Workshop wiki and "Watch" it
+* create CodeAcademy account
+* complete Python introductory lesson (Python Syntax), all 5 sections
+* bring questions and problems
+
+be prepared to explain a lesson to the group
+
 ## First Meeting Agenda
 
 ### Where and When
