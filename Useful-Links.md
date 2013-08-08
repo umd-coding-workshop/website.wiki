@@ -21,9 +21,9 @@ The following are links that may be useful to workshop participants.
 
 ### Coding Environments/IDEs
 
-Komodo edit http://www.activestate.com/komodo-edit
-Cloud9
-Idle (comes with most Python installations) http://www.python.org/getit/
+[Komodo Edit] (http://www.activestate.com/komodo-edit)
+[Idle (comes with most Python installations)] (http://www.python.org/getit/)
+[Cloud9] (https://c9.io)
 
 ### Safari Tech Books (these require UMD login)
 
