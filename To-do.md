@@ -4,5 +4,4 @@
 1. Something else I forgot already.
 1. Oh, send out doodle poll and schedule next lessons.
 1. Type up minutes from meeting
-1. Should we have a page of links to members' Github pages?
-
+1. Should we have a page of links to members' Github pages? I'd like to see what other people are working on.
