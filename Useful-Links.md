@@ -19,7 +19,7 @@ The following are links that may be useful to workshop participants.
 [Another one](http://pythonmonk.com)  
 [Google's Python Class](https://developers.google.com/edu/python)
 
-### Safari Tech Books
+### Safari Tech Books (these require UMD login)
 
 [Learning Python, 5th Edition](http://bit.ly/12HY2lD)  
 [Think Python](http://bit.ly/12HYj8g)  
