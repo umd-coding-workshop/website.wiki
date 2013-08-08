@@ -1,6 +1,5 @@
 The following are links that may be useful to workshop participants.
 
-
 ### Nuts and Bolts
 
 [Github for the group](https://github.com/organizations/umd-coding-workshop)  
