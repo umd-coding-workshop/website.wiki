@@ -19,6 +19,12 @@ The following are links that may be useful to workshop participants.
 [Another one](http://pythonmonk.com)  
 [Google's Python Class](https://developers.google.com/edu/python)
 
+### Coding Environments/IDEs
+
+Komodo edit http://www.activestate.com/komodo-edit
+Cloud9
+Idle (comes with most Python installations) http://www.python.org/getit/
+
 ### Safari Tech Books (these require UMD login)
 
 [Learning Python, 5th Edition](http://bit.ly/12HY2lD)  
