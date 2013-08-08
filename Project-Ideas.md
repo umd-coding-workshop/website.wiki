@@ -10,5 +10,4 @@ Problem: In 2001, a friend and I started a website called the [Sugar Quill](http
 I'd like to have an app that would use the iPhone's camera to read ISBNs from books, automatically look them up using LOC's catalog API, and import the catalog record into Zotero. Parts of this already exist, so it might not be as difficult as it sounds.
 
 #### Create Graph
-
 I would like to use data on spread sheet to generate graph and report if possible. Madhu
