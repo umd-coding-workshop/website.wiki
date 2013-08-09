@@ -8,4 +8,4 @@
 [Useful Links](https://github.com/umd-coding-workshop/website/wiki/Useful-Links)    
 [Project Ideas](https://github.com/umd-coding-workshop/website/wiki/Project-Ideas)  
 
-[Agenda for First Meeting](https://github.com/umd-coding-workshop/website/wiki/Agendas)  
+[Agendas](https://github.com/umd-coding-workshop/website/wiki/Agendas)  
