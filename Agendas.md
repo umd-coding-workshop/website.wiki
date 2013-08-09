@@ -2,13 +2,14 @@
 
 ### Review homework from previous meeting
 
-* create github account
-* find the UMD Libraries Coding Workshop wiki and "Watch" it
-* create CodeAcademy account
-* complete Python introductory lesson (Python Syntax), all 5 sections
+* create github account [(github.com)](http://github.com)
+* find the UMD Libraries Coding Workshop wiki and "Watch" and "Star" it
+* create [CodeAcademy](http://codeacademy.com) account
+* complete Python introductory lesson [(Python Syntax)](http://www.codecademy.com/tracks/python), all 5 sections
 * bring questions and problems
 
-be prepared to explain a lesson to the group
+Be prepared to explain a lesson to the group  
+Tentative: presentation of real-world Python applications  
 
 ## First Meeting Agenda
 
