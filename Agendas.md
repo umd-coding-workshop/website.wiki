@@ -5,7 +5,7 @@
 * create github account [(github.com)](http://github.com)
 * find the UMD Libraries Coding Workshop wiki and "Watch" and "Star" it
 * create [CodeAcademy](http://codeacademy.com) account
-* complete Python introductory lesson [(Python Syntax)](http://www.codecademy.com/tracks/python), all 5 sections
+* complete Python introductory lesson [(Python Syntax)](http://www.codecademy.com/courses/introduction-to-python-6WeG3), all 5 sections
 * bring questions and problems
 
 Be prepared to explain a lesson to the group  
