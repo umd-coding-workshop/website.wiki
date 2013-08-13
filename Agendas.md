@@ -1,4 +1,8 @@
-## Second Meeting (TBD)
+## Second Meeting Agenda
+
+### Where and When
+Wednesday, August 14, 2:30-3:30, in McKeldin 6107  
+[Join with Adobe Connect](https://webmeeting.umd.edu/r9dt66camvd/)  
 
 ### Review homework from previous meeting
 
