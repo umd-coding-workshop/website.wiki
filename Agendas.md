@@ -1,3 +1,18 @@
+## Third Meeting Agenda
+
+### Where and When
+Friday, August 23, 11:00-12:00, in McKeldin 6107  
+
+### Review homework from previous meeting
+
+* complete the next two Python tutorials:
+    * [(Strings & Console Output)](http://www.codecademy.com/courses/python-beginner-sRXwR?curriculum_id=4f89dab3d788890003000096) Including [Project: Date and Time](http://www.codecademy.com/courses/python-beginner-en-zFPOx/0/1?curriculum_id=4f89dab3d788890003000096)
+    * [Conditionals & Code Flow](http://www.codecademy.com/courses/python-beginner-BxUFN?curriculum_id=4f89dab3d788890003000096) Including [Project: PygLatin](http://www.codecademy.com/courses/python-beginner-2W5v7?curriculum_id=4f89dab3d788890003000096)      
+* bring questions and problems
+* be prepared to talk through a lesson or problem you had
+
+### Tentative: [Josh Westgard](https://github.com/jwestgard) will share a real-world example of how he has used a Python script
+
 ## Second Meeting Agenda
 
 ### Where and When
