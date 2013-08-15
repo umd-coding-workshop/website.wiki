@@ -2,6 +2,7 @@
 
 ### Where and When
 Friday, August 23, 11:00-12:00, in McKeldin 6107  
+[Join with Adobe Connect](https://webmeeting.umd.edu/r98uinxtc2g/) 
 
 ### Review homework from previous meeting
 
@@ -11,7 +12,7 @@ Friday, August 23, 11:00-12:00, in McKeldin 6107
 * bring questions and problems
 * be prepared to talk through a lesson or problem you had
 
-### Tentative: [Josh Westgard](https://github.com/jwestgard) will share a real-world example of how he has used a Python script
+### [Josh Westgard](https://github.com/jwestgard) will share a real-world example of how he has used a Python script
 
 ## Second Meeting Agenda
 
