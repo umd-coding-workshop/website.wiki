@@ -4,7 +4,7 @@
 Friday, August 23, 11:00-12:00, in McKeldin 6107  
 [Join with Adobe Connect](https://webmeeting.umd.edu/r98uinxtc2g/) 
 
-### Review homework from previous meeting
+### Homework Review
 
 * complete the next two Python tutorials:
     * [(Strings & Console Output)](http://www.codecademy.com/courses/python-beginner-sRXwR?curriculum_id=4f89dab3d788890003000096) Including [Project: Date and Time](http://www.codecademy.com/courses/python-beginner-en-zFPOx/0/1?curriculum_id=4f89dab3d788890003000096)
@@ -12,7 +12,9 @@ Friday, August 23, 11:00-12:00, in McKeldin 6107
 * bring questions and problems
 * be prepared to talk through a lesson or problem you had
 
-### [Josh Westgard](https://github.com/jwestgard) will share a real-world example of how he has used a Python script
+### Guest Speaker
+
+[Josh Westgard](https://github.com/jwestgard) will share a real-world example of how he has used a Python script
 
 ## Second Meeting Agenda
 
@@ -20,7 +22,7 @@ Friday, August 23, 11:00-12:00, in McKeldin 6107
 Wednesday, August 14, 2:30-3:30, in McKeldin 6107  
 [Join with Adobe Connect](https://webmeeting.umd.edu/r9dt66camvd/)  
 
-### Review homework from previous meeting
+### Homework Review
 
 * create github account [(github.com)](http://github.com)
 * find the UMD Libraries Coding Workshop wiki and "Watch" and "Star" it
