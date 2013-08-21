@@ -4,8 +4,6 @@
 [CodeAcademy](http://www.codecademy.com/)    
 [Coding Workshop on Github](https://github.com/umd-coding-workshop)  
 
-[Meeting Schedule](https://github.com/umd-coding-workshop/website/wiki/Meeting-Schedule)  
+[Meeting Schedule and Agendas](https://github.com/umd-coding-workshop/website/wiki/Agendas)  
 [Useful Links](https://github.com/umd-coding-workshop/website/wiki/Useful-Links)    
 [Project Ideas](https://github.com/umd-coding-workshop/website/wiki/Project-Ideas)  
-
-[Agendas](https://github.com/umd-coding-workshop/website/wiki/Agendas)  
