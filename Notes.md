@@ -8,7 +8,7 @@ Pseudocode: Write what your program should do in plain English.
 
 Windows/Mac compatibility problems arise with the direction of slashes for file names.
 
-Couldn't show working code due to cross-platform compatibility. 
+Couldn't show working code due to cross-platform incompatibility. 
 
 Several people feel that Codeacademy, while helpful, isn't quite the same as *learning* Python.
 
