@@ -2,7 +2,7 @@
 
 ### Where and When
 Friday, August 23, 11:00-12:00, in McKeldin 6107  
-[Join with Adobe Connect](https://webmeeting.umd.edu/r98uinxtc2g/) 
+[Join with Adobe Connect](https://webmeeting.umd.edu/r98uinxtc2g/)   
 [Notes on this meeting](https://github.com/umd-coding-workshop/website/wiki/Notes#august-23-2013-meeting-notes)  
 [Adobe Connect Recording of this meeting](https://webmeeting.umd.edu/p1w23lox024/)  
 
