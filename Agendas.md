@@ -1,3 +1,4 @@
+Fourth meeting and subsequent meeting agendas will be under [Issues](https://github.com/umd-coding-workshop/website/issues?state=open)  
 ## Fourth Meeting Agenda
 
 ### Where and When
