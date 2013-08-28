@@ -2,7 +2,7 @@ Fourth meeting and subsequent meeting agendas will be under [Issues](https://git
 ## Fourth Meeting Agenda
 
 ### Where and When
-TBD  
+Wednesday, August 28, 1:30 pm
 [Join with Adobe Connect]()   
 [Notes on this meeting]()  
 [Adobe Connect Recording of this meeting]()  
