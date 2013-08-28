@@ -9,7 +9,7 @@ Wednesday, August 28, 1:30-2:30 pm, McK 6107
 
 ### Homework Review
 
-* complete the Doodle poll on best meeting times
+* complete the [Doodle poll](http://doodle.com/qcrnk6b563mayfnt) on best meeting times
 * complete the next two Python tutorials:
     * [Functions](http://www.codecademy.com/courses/python-beginner-c7VZg?curriculum_id=4f89dab3d788890003000096) Including [Project: Take a Vacation](http://www.codecademy.com/courses/python-beginner-P5YtY?curriculum_id=4f89dab3d788890003000096)
 
