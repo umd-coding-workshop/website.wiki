@@ -2,8 +2,8 @@ Fourth meeting and subsequent meeting agendas will be under [Issues](https://git
 ## Fourth Meeting Agenda
 
 ### Where and When
-Wednesday, August 28, 1:30 pm   
-[Join with Adobe Connect]()   
+Wednesday, August 28, 1:30-2:30 pm, McK 6107   
+[Join with Adobe Connect](https://webmeeting.umd.edu/r9lyo8bqo7c/ )   
 [Notes on this meeting]()  
 [Adobe Connect Recording of this meeting]()  
 
