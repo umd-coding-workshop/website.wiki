@@ -1,4 +1,9 @@
-**Fourth meeting and subsequent meeting agendas will be under [Issues](https://github.com/umd-coding-workshop/website/issues?labels=Agenda)  **
+
+***
+
+**Fourth meeting and subsequent meeting agendas will be under [Issues](https://github.com/umd-coding-workshop/website/issues?labels=Agenda)**
+
+***
 
 ## Third Meeting Agenda
 
