@@ -1,22 +1,4 @@
-Fourth meeting and subsequent meeting agendas will be under [Issues](https://github.com/umd-coding-workshop/website/issues?state=open)  
-## Fourth Meeting Agenda
-
-### Where and When
-Wednesday, August 28, 1:30-2:30 pm, McK 6107   
-[Join with Adobe Connect](https://webmeeting.umd.edu/r9lyo8bqo7c/ )   
-[Notes on this meeting]()  
-[Adobe Connect Recording of this meeting]()  
-
-### Homework Review
-
-* complete the [Doodle poll](http://doodle.com/qcrnk6b563mayfnt) on best meeting times
-* complete the next two Python tutorials:
-    * [Functions](http://www.codecademy.com/courses/python-beginner-c7VZg?curriculum_id=4f89dab3d788890003000096) Including [Project: Take a Vacation](http://www.codecademy.com/courses/python-beginner-P5YtY?curriculum_id=4f89dab3d788890003000096)
-
-### Activity
-
-* set up Cloud 9 IDE so we can start using Python outside of Codeacademy
-* this is not homework, we'll go through it together at the meeting
+## Fourth meeting and subsequent meeting agendas will be under [Issues](https://github.com/umd-coding-workshop/website/issues?labels=Agenda)  
 
 ## Third Meeting Agenda
 
