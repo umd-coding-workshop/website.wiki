@@ -28,7 +28,8 @@ I keep getting confused between Python version. Codeacademy is using Python 2.7 
 
 [Komodo Edit](http://www.activestate.com/komodo-edit)<br />
 [IDLE](http://www.python.org/getit/)<br />
-[Cloud9](https://c9.io)
+[Cloud9](https://c9.io)  
+[Codeacademy Labs](http://labs.codecademy.com) 
 
 ### Safari Tech Books (these require UMD login)
 
