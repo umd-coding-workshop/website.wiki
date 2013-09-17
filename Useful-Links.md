@@ -18,6 +18,12 @@ The following are links that may be useful to workshop participants.
 [Another one](http://pythonmonk.com)  
 [Google's Python Class](https://developers.google.com/edu/python)
 
+### Python 3 vs Python 2
+I keep getting confused between Python version. Codeacademy is using Python 2.7 but some of the code we've looked at or written outside Codeacademy uses Python 3. Here are some handy links for looking at differences between the two, from Codeacademy lesson 7.    
+
+[What's New in Python 3](http://docs.python.org/3/whatsnew/3.0.html)  
+[Python 2 or Python 3](https://wiki.python.org/moin/Python2orPython3)  
+
 ### Coding Environments/IDEs
 
 [Komodo Edit](http://www.activestate.com/komodo-edit)<br />
