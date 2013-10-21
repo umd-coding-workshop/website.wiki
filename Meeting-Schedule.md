@@ -7,7 +7,7 @@ Monday, September 23rd, 2013 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.
 Friday, October 4th, 2013 | 9:00-10:00am | MCK 6101| [Agenda](https://github.com/umd-coding-workshop/website/issues/31)
 Thursday, October 10th, 2013 | 9:00-10:00am | MCK B0228 (DSS Conference Room | [TBD]()
 Tuesday, October 15th, 2013 | 3:00-4:00pm | MCK B0228 (DSS Conference Room) | [TBD]()
-Monday, October 21st, 2013 | 3:00-4:00pm | TBD | [TBD]()
+Monday, October 21st, 2013 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/36)
 Friday, November 1st, 2013 | 9:00-10:00am | TBD | [TBD]()
 Thursday, November 7th, 2013 | 9:00-10:00am | TBD | [TBD]()
 Tuesday, November 12th, 2013 | 3:00-4:00pm | TBD | [TBD]()
