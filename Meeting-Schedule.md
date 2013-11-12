@@ -11,7 +11,7 @@ Monday, October 21st, 2013 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.co
 Friday, November 1st, 2013 | 9:00-10:00am | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/38)
 Thursday, November 7th, 2013 | 9:00-10:00am | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/45)
 Tuesday, November 12th, 2013 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/49)
-Monday, November 18th, 2013 | 3:00-4:00pm | TBD | [TBD]()
+Monday, November 18th, 2013 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/50)
 Friday, November 29th, 2013 | 9:00-10:00am | TBD | [TBD]()
 Thursday, December 5th, 2013 | 9:00-10:00am | TBD | [TBD]()
 Tuesday, December 10th, 2013 | 3:00-4:00pm | TBD | [TBD]()
