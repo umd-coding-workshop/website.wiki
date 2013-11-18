@@ -1,4 +1,4 @@
-This page will contain instructions to clone a GitHub repository to Cloud9, make/save changes in Cloud9, and push the new version back to GitHub.
+This page contains instructions on how to clone a GitHub repository to Cloud9, make/save changes in Cloud9, and push the new version back to GitHub.
 
 # How to Clone a GitHub Repository:
 1. If you're cloning a repository that the UMD Coding Workshop is working on together, click here [https://github.com/umd-coding-workshop](https://github.com/umd-coding-workshop) to see the list of repositories we're working on, and click the repository you want to work on.
