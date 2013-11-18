@@ -1,0 +1,1 @@
+This page will contain instructions to clone a GitHub repository to Cloud9, make/save changes in Cloud9, and push the new version back to GitHub.
