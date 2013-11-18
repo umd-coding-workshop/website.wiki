@@ -14,8 +14,5 @@ This page will contain instructions to clone a GitHub repository to Cloud9, make
 # How to Make Changes to a GitHub Repository in Cloud9:
 1. From your Cloud9 dashboard, select a repository from the menu on the left, and then click "Start Editing" to open it.
 2. Edit files, create new files, etc. Do what you gotta do.
-3. Commands that will come in handy include: 
-* ``$ git status`` to see if you've modified any files;
-* ``$ git add *`` to add all modified files to the stage;
-* ``git commit -m "your message about what you changed"`` to commit your changes;
+3. Commands that will come in handy include: ``$ git status`` to see if you've modified any files; ``$ git add *`` to add all modified files to the stage; and ``git commit -m "your message about what you changed"`` to commit your changes.
 4. Finally, type ``$ git push origin master`` in the terminal to push all of your changes back to the GitHub repository.
