@@ -15,4 +15,4 @@ Monday, November 18th, 2013 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.c
 Friday, November 29th, 2013 | 9:00-10:00am | Canceled for Thanksgiving| [TBD]()
 Thursday, December 5th, 2013 | 9:00-10:00am | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/55)
 Tuesday, December 10th, 2013 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/56)
-Monday, December 16th, 2013 | 3:00-4:00pm | TBD | [TBD]()
+Monday, December 16th, 2013 | 3:00-4:00pm | MCK 6103 | [TBD]()
