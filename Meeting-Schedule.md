@@ -17,3 +17,6 @@ Thursday, December 5th, 2013 | 9:00-10:00am | MCK 6103 | [Agenda](https://github
 Tuesday, December 10th, 2013 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/56)
 Monday, December 16th, 2013 | 3:00-4:00pm | MCK 6103 | [TBD]()
 Wednesday, March 5th, 2014 | 3:00-4:00pm | MCK 7121 | [Agenda](https://github.com/umd-coding-workshop/website/issues/63)
+Monday, March 24th, 2014 | 3:00-4:00pm | MCK 7113 | [Agenda](https://github.com/umd-coding-workshop/website/issues/66)
+Tuesday, April 1st, 2014 | 2:00-3:00pm | Virtual -- Microsoft Lync | [Agenda](https://github.com/umd-coding-workshop/website/issues/68)
+Tuesday, April 11th, 2014 | 10:00-11:00am | MCK 7111 | [Agenda](https://github.com/umd-coding-workshop/website/issues/67)
