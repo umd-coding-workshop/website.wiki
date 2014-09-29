@@ -1,7 +1,7 @@
 # UMD Libraries Coding Workshop 
 ### Fall 2014 Reboot
 
-The coding workshop was first launched in August 2013, and has been through a number of transformations over the past year.  But whether a very large group or a small one, whether lesson-based or more project-focussed, one thing has remained a constant: that the workshop is supportive and open to all participants regardless or prior programming experience.  The direction and approach that the group will take as we begin anew in Fall 2014 remains to be determined.  If you are interesting in participating, please join us for an organizational meeting on Friday, Oct. 3 at 3:00 pm in McKeldin 7121.  Our regular meeting time for Fall 2014 will be Mondays at 3 pm.
+The coding workshop was first launched in August 2013, and has been through a number of transformations over the past year.  But whether a very large group or a small one, whether lesson-based or more project-focussed, one thing has remained a constant: the workshop is supportive and open to all participants regardless of prior programming experience.  The direction and approach that the group will take as we begin anew in Fall 2014 remains to be determined.  If you are interesting in participating, please join us for an organizational meeting on Friday, Oct. 3 at 3:00 pm in McKeldin 7121.  Our regular meeting time for Fall 2014 will be Mondays at 3 pm.
 
 ### Hacking the Shell
 
