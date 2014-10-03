@@ -1,7 +1,10 @@
 # UMD Libraries Coding Workshop 
 ### Fall 2014 Reboot
+In fall 2014 the Coding Workshop will meet on Mondays at 3 pm, starting Oct. 13, and continuing at least until Dec. 15.
 
-The coding workshop was first launched in August 2013, and has been through a number of transformations over the past year.  But whether a very large group or a small one, whether lesson-based or more project-focussed, one thing has remained a constant: the workshop is supportive and open to all participants regardless of prior programming experience.  The direction and approach that the group will take as we begin anew in Fall 2014 remains to be determined.  If you are interesting in participating, please join us for an organizational meeting on Friday, Oct. 3 at 3:00 pm in McKeldin 7121.  Our regular meeting time for Fall 2014 will be Mondays at 3 pm.
+The coding workshop was first launched in August 2013, and has been through a number of transformations over the past year.  But whether a very large group or a small one, whether lesson-based or more project-focussed, one thing has remained a constant: the workshop is supportive and open to all participants regardless of prior programming experience.  
+
+In fall 2014, the group will function more like an interest- and support-group than a class. Participants are encouraged to work through Codecademy lessons at their own pace outside of meetings and bring questions for discussion to the weekly meetings.  The remainder of our meeting time will be devoted to presentations on discrete topics related to programming, as well as to project-oriented (either individually or in groups) work sessions and discussions. The primary language of focus will be Python, but other languages and technologies will be explored as needed.
 
 ### Hacking the Shell
 
