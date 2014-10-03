@@ -1,3 +1,18 @@
+## Current Series
+Date | Time | Location | Agenda
+--- | --- | --- | ---
+Monday, October 13th, 2014 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/67)
+Monday, October 20th, 2014 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/68)
+Monday, October 27th, 2014 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Monday, November 3rd, 2014 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Monday, November 10th, 2014 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Monday, November 17th, 2014 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Monday, November 24th, 2014 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Monday, December 1st, 2014 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Monday, December 8th, 2014 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Monday, December 15th, 2014 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+
+## Past Iterations of the Workshop
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Wednesday, August 28, 2013 | 1:30-2:30pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/18)
@@ -20,5 +35,3 @@ Wednesday, March 5th, 2014 | 3:00-4:00pm | MCK 7121 | [Agenda](https://github.co
 Monday, March 24th, 2014 | 3:00-4:00pm | MCK 7113 | [Agenda](https://github.com/umd-coding-workshop/website/issues/66)
 Tuesday, April 1st, 2014 | 2:00-3:00pm | Virtual -- Microsoft Lync | [Agenda](https://github.com/umd-coding-workshop/website/issues/68)
 Tuesday, April 11th, 2014 | 10:00-11:00am | MCK 7111 | [Agenda](https://github.com/umd-coding-workshop/website/issues/67)
-Monday, October 13th, 2014 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-Monday, October 20th, 2014 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
