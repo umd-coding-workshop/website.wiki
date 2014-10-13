@@ -8,3 +8,4 @@
 [Useful Links](https://github.com/umd-coding-workshop/website/wiki/Useful-Links)    
 [Project Ideas](https://github.com/umd-coding-workshop/website/wiki/Project-Ideas)    
 [Cloud9 Instructions](https://github.com/umd-coding-workshop/website/wiki/Cloud9-Instructions)
+[Adobe Connect](https://webmeeting.umd.edu/umd-coding-workshop)
