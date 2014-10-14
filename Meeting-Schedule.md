@@ -1,4 +1,6 @@
 ## Current Series
+To add all scheduled meetings to your calendar, [subscribe to this Google calendar](https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics).
+
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, October 13th, 2014 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/79)
