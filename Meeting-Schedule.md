@@ -1,5 +1,5 @@
 ## Current Series
-To add all scheduled meetings to your calendar, [subscribe to this Google calendar](https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics). If we need to make any alterations to the schedule, we will push changes out to subscribed users using this calendar.  We will also post any needed changes on this page.
+To add all scheduled meetings to your calendar, [subscribe to this Google calendar](https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics). If we need to make any alterations to the schedule, we will push changes out to subscribed users through this calendar.  We will also post changes below.
 
 Date | Time | Location | Agenda
 --- | --- | --- | ---
