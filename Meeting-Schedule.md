@@ -1,12 +1,6 @@
 ## Current Series
 The Workshop meets every Monday at 3pm in McKeldin 6103 (exception 11/17, see below). 
 
-We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
-
-1. [Download a calendar snapshot to your personal calendar](https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics).
-
-2. Subscribe to the group calendar by copying this URL into the calendar subscription feature of your calendar client (the precise steps depend on which client you are using): `https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics`
-
 ### Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
@@ -24,6 +18,12 @@ Monday, December 15th, 2014 | 3:00-4:00pm | MCK 6103 | TBA
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, October 13th, 2014 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/79)
+
+We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
+
+1. [Download a calendar snapshot to your personal calendar](https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics).
+
+2. Subscribe to the group calendar by copying this URL into the calendar subscription feature of your calendar client (the precise steps depend on which client you are using): `https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics`
 
 ## Archive of Meetings from the 2013-2014 Series
 Date | Time | Location | Agenda
