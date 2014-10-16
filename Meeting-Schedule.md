@@ -1,6 +1,9 @@
 ## Current Series
-To add all scheduled meetings to your calendar, [subscribe to this Google calendar](https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics). If we need to make any alterations to the schedule, we will push changes out to subscribed users through this calendar.  We will also post changes below.
+The Workshop is currently meeting every Monday at 3pm in McKeldin 6103 (exception 11/17, see below). We have created a Google calendar to make it easy to add the meetings to your calendar.  You can:
+1. [Download a calendar snapshot to your personal calendar](https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics).
+2. Subscribe to the group calendar by copying this URL into the calendar subscription feature of your calendar client (the precise steps depend on which client you are using): https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics
 
+### Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, October 13th, 2014 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/79)
@@ -14,7 +17,12 @@ Monday, December 1st, 2014 | 3:00-4:00pm | MCK 6103 | TBA
 Monday, December 8th, 2014 | 3:00-4:00pm | MCK 6103 | TBA
 Monday, December 15th, 2014 | 3:00-4:00pm | MCK 6103 | TBA
 
-## Past Iterations of the Workshop
+### Past Meetings
+Date | Time | Location | Agenda
+--- | --- | --- | ---
+Monday, October 13th, 2014 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/79)
+
+## Archive of Meetings from the 2013-2014 Series
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Wednesday, August 28, 2013 | 1:30-2:30pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/18)
