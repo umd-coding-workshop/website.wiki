@@ -15,7 +15,7 @@ The following are links that may be useful to workshop participants.
 [Great tutorial on Python from a historian's perspective](http://programminghistorian.org/)  
 [Interactive Python Tutorial](http://www.trypython.org)  
 [Another one](http://www.learnpython.org)  
-[Another one](http://pythonmonk.com)  
+[Another one](http://pythonmonk.com)
 [Google's Python Class](https://developers.google.com/edu/python)
 
 ### Python 3 vs Python 2
