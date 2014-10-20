@@ -30,6 +30,8 @@ I keep getting confused between Python version. Codeacademy is using Python 2.7 
 [IDLE](http://www.python.org/getit/)<br />
 [Cloud9](https://c9.io)  
 [Codeacademy Labs](http://labs.codecademy.com) 
+[Aptana Studio 3](http://www.aptana.com/products/studio3)
+[PyCharm](https://www.jetbrains.com/pycharm/)
 
 ### Safari Tech Books (these require UMD login)
 
