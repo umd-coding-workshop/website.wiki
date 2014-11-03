@@ -4,9 +4,8 @@ The Workshop meets every Monday at 3pm in McKeldin 6103 (exception 11/17, see be
 ### Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Monday, October 27th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/81)
-Monday, November 3rd, 2014 | 3:00-4:00pm | MCK 6103 | TBA
-Monday, November 10th, 2014 | 3:00-4:00pm | MCK 6103 | TBA
+Monday, November 3rd, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/82)
+Monday, November 10th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/83)
 Monday, November 17th, 2014 | 3:00-4:00pm | MCK 0228B | TBA
 Monday, November 24th, 2014 | 3:00-4:00pm | MCK 6103 | TBA
 Monday, December 1st, 2014 | 3:00-4:00pm | MCK 6103 | TBA
@@ -16,6 +15,7 @@ Monday, December 15th, 2014 | 3:00-4:00pm | MCK 6103 | TBA
 ### Past Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
+Monday, October 27th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/81)
 Monday, October 20th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/80)
 Monday, October 13th, 2014 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/79)
 
