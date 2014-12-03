@@ -1,4 +1,3 @@
-## Current Series
 The Workshop meets every Monday at 3pm in McKeldin 0228B. 
 
 ### Upcoming Meetings
