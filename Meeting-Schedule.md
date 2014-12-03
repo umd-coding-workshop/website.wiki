@@ -6,7 +6,7 @@ Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, December 8th, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/87)
 Monday, December 15th, 2014 | 3:00-4:00pm | @MITH | [Agenda](https://github.com/umd-coding-workshop/website/issues/88)
-**TBD:** Monday, December 22nd, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/89)
+**TBD: Monday, December 22nd, 2014** | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/89)
 
 ### 2015 Schedule
 Date | Time | Location | Agenda
@@ -24,26 +24,13 @@ Monday, March 9th, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
 Monday, March 16th, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
 Monday, March 23rd, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
 
-
-### Past Meetings
-Date | Time | Location | Agenda
---- | --- | --- | ---
-Monday, December 1st, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/86)
-Monday, November 24th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/85)
-Monday, November 17th, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/84)
-Monday, November 10th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/83)
-Monday, November 3rd, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/82)
-Monday, October 27th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/81)
-Monday, October 20th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/80)
-Monday, October 13th, 2014 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/79)
-
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
 
 1. [Download a calendar snapshot to your personal calendar](https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics).
 
 2. Subscribe to the group calendar by copying this URL into the calendar subscription feature of your calendar client (the precise steps depend on which client you are using): `https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics`
 
-## Archive of Meetings from the 2013-2014 Series
+## Past Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Wednesday, August 28, 2013 | 1:30-2:30pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/18)
@@ -66,3 +53,11 @@ Wednesday, March 5th, 2014 | 3:00-4:00pm | MCK 7121 | [Agenda](https://github.co
 Monday, March 24th, 2014 | 3:00-4:00pm | MCK 7113 | [Agenda](https://github.com/umd-coding-workshop/website/issues/66)
 Tuesday, April 1st, 2014 | 2:00-3:00pm | Virtual -- Microsoft Lync | [Agenda](https://github.com/umd-coding-workshop/website/issues/68)
 Tuesday, April 11th, 2014 | 10:00-11:00am | MCK 7111 | [Agenda](https://github.com/umd-coding-workshop/website/issues/67)
+Monday, October 13th, 2014 | 3:00-4:00pm | MCK 6107 | [Agenda](https://github.com/umd-coding-workshop/website/issues/79)
+Monday, October 20th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/80)
+Monday, October 27th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/81)
+Monday, November 3rd, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/82)
+Monday, November 10th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/83)
+Monday, November 17th, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/84)
+Monday, November 24th, 2014 | 3:00-4:00pm | MCK 6103 | [Agenda](https://github.com/umd-coding-workshop/website/issues/85)
+Monday, December 1st, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/86)
