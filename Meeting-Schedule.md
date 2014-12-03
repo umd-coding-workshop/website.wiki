@@ -6,6 +6,23 @@ Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, December 8th, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/87)
 Monday, December 15th, 2014 | 3:00-4:00pm | @MITH | [Agenda](https://github.com/umd-coding-workshop/website/issues/88)
+**TBD:** Monday, December 22nd, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/89)
+
+### 2015 Schedule ###
+--- | --- | --- | ---
+Monday, January 5th, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+Monday, January 12th, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+Monday, January 19th, 2014 | MLK Day -- no meeting
+Monday, January 26th, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+Monday, February 2nd, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+Monday, February 9th, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+Monday, February 16th, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+Monday, February 23rd, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+Monday, March 2nd, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+Monday, March 9th, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+Monday, March 16th, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+Monday, March 23rd, 2014 | 3:00-4:00pm | MCK 0228B | Agenda TBD
+
 
 ### Past Meetings
 Date | Time | Location | Agenda
