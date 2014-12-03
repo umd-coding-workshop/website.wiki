@@ -5,7 +5,7 @@ The Workshop meets every Monday at 3pm in McKeldin 0228B.
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, December 8th, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/87)
-Monday, December 15th, 2014 | 3:00-4:00pm | MCK 0228B | TBA
+Monday, December 15th, 2014 | 3:00-4:00pm | @MITH | [Agenda](https://github.com/umd-coding-workshop/website/issues/88)
 
 ### Past Meetings
 Date | Time | Location | Agenda
