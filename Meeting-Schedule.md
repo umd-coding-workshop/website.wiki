@@ -5,7 +5,7 @@ Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, December 8th, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/87)
 Monday, December 15th, 2014 | 3:00-4:00pm | @MITH | [Agenda](https://github.com/umd-coding-workshop/website/issues/88)
-**TBD: Monday, December 22nd, 2014** | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/89)
+Monday, December 22nd, 2014 | 3:00-4:00pm | MCK 0228B | [Agenda](https://github.com/umd-coding-workshop/website/issues/89)
 
 ### 2015 Schedule
 Date | Time | Location | Agenda
