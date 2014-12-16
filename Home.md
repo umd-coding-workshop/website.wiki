@@ -1,14 +1,10 @@
 # UMD Libraries Coding Workshop 
-### Fall 2014 Reboot
-In fall 2014 the Coding Workshop will meet on Mondays at 3 pm, starting Oct. 13, and continuing at least until Dec. 15.
-
-The coding workshop was first launched in August 2013, and has been through a number of transformations over the past year.  But whether a very large group or a small one, whether lesson-based or more project-focussed, one thing has remained a constant: the workshop is supportive and open to all participants regardless of prior programming experience.  
-
-In fall 2014, the group will function more like an interest- and support-group than a class. Participants are encouraged to work through Codecademy lessons at their own pace outside of meetings and bring questions for discussion to the weekly meetings.  The remainder of our meeting time will be devoted to presentations on discrete topics related to programming, as well as to project-oriented (either individually or in groups) work sessions and discussions. The primary language of focus will be Python, but other languages and technologies will be explored as needed.
+The Coding Workshop meets Mondays from 3-4 pm, usually in McKeldin B0228 (DSS Conference Room).
 
 ### Hacking the Shell
-
 The coding workshop is a forum and a gathering space for library staff interested in coding/computer programming. It is part support group, part learning experience, and part discussion forum. You need no experience whatsoever to participate.
+
+The group began meeting in August 2013, and has been through a number of transformations over its life. It currently functions more like an interest-group than a class. Beginning participants are encouraged to work through Codecademy lessons at their own pace outside of meetings and bring questions for discussion to the weekly meetings.  Meetings also feature presentations on discrete topics related to programming, and project-oriented work sessions (either individually or in groups). The primary language of focus is Python, but other languages and technologies are often discussed.
 
 ### Why Learn Code?
 
