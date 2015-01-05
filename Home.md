@@ -1,6 +1,8 @@
 # UMD Libraries Coding Workshop 
 The Coding Workshop [meets Mondays from 3-4 pm](https://github.com/umd-coding-workshop/website/wiki/Meeting-Schedule), usually in McKeldin B0228 (DSS Conference Room).
 
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/umd-coding-workshop/website?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
 ### Hacking the Shell
 The coding workshop is a forum and a gathering space for library staff interested in coding/computer programming. It is part support group, part learning experience, and part discussion forum. You need no experience whatsoever to participate.
 
