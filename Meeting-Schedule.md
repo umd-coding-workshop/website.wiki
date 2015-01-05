@@ -3,18 +3,27 @@ The Workshop meets every Monday at 3pm in McKeldin B0228.
 ## Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Monday, January 5th, 2014 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/92)
-Monday, January 12th, 2014 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, January 19th, 2014 | MLK Day -- no meeting
-Monday, January 26th, 2014 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, February 2nd, 2014 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, February 9th, 2014 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, February 16th, 2014 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, February 23rd, 2014 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, March 2nd, 2014 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, March 9th, 2014 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, March 16th, 2014 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, March 23rd, 2014 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, January 5th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/92)
+Monday, January 12th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, January 19th, 2015 | MLK Day -- no meeting
+Monday, January 26th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, February 2nd, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, February 9th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, February 16th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, February 23rd, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, March 2nd, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, March 9th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, March 16th, 2015 | Spring Break -- no meeting
+Monday, March 23rd, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, March 30th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, April 6th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, April 13th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, April 20th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, April 27th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, May 4th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, May 11th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, May 18th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, May 25th, 2015 | Memorial Day -- no meeting
 
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
 
