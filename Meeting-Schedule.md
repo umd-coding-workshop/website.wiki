@@ -4,9 +4,9 @@ The Workshop meets every Monday at 3pm in McKeldin B0228.
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, January 5th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/92)
-Monday, January 12th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, January 12th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/93)
 Monday, January 19th, 2015 | MLK Day -- no meeting
-Monday, January 26th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, January 26th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/94)
 Monday, February 2nd, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
 Monday, February 9th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
 Monday, February 16th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
