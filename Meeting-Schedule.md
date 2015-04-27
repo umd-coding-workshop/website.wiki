@@ -4,9 +4,9 @@ The Workshop meets every Monday at 3pm in McKeldin B0228.
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, April 27th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/109)
-Monday, May 4th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, May 4th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/110)
 Monday, May 11th, 2015 | Future of the Research Library talk -- no meeting
-Monday, May 18th, 2015 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, May 18th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/111)
 Monday, May 25th, 2015 | Memorial Day -- no meeting
 
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
