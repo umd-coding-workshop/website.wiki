@@ -64,3 +64,5 @@ Monday, March 30th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com
 Monday, April 6th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/106)
 Monday, April 13th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/107)
 Monday, April 20th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/108)
+Monday, April 27th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/109)
+Monday, May 4th, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/110)
