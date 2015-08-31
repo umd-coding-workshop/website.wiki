@@ -3,17 +3,22 @@ The Workshop meets every Monday at 3pm in McKeldin B0228.
 ## Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Monday, June 22, 2015 | 3:00-4:00pm | MCK B0228 | No Meeting
-Monday, June 29, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
-Monday, July 6, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
-Monday, July 13, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
-Monday, July 20, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
-Monday, July 27, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
-Monday, August 3, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
-Monday, August 10, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
-Monday, August 17, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
-Monday, August 24, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
-Monday, August 31, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, September 7, 2015 | | | Labor Day: No Meeting
+Monday, September 14, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/115)
+Monday, September 21, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, September 28, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, October 5, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, October 12, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, October 19, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, October 26, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, November 2, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, November 9, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, November 16, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, November 23, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, November 30, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, December 7, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, December 14, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, December 21, 2015 | | | Winter Break: No Meeting
 
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
 
@@ -80,3 +85,14 @@ Monday, May 25th, 2015 | Memorial Day -- no meeting
 Monday, June 1, 2015 | 3:00-4:00pm | Outside MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/112)
 Monday, June 8, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
 Monday, June 15, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, June 22, 2015 | 3:00-4:00pm | MCK B0228 | No Meeting
+Monday, June 29, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, July 6, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, July 13, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, July 20, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, July 27, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, August 3, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, August 10, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, August 17, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, August 24, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, August 31, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
