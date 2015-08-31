@@ -1,4 +1,4 @@
-## Common problems and tasks when working with spreadsheet data
+### Common problems and tasks when working with spreadsheet data
 
 Add your thoughts below for the next meeting.  We'll discuss strategies and try to develop solutions at our next meeting.
 
@@ -10,7 +10,7 @@ Add your thoughts below for the next meeting.  We'll discuss strategies and try 
 
 [please add more ideas]
 
-## Links to utilities and software helpful in solving these problems
+### Links to utilities and software helpful in solving these problems
 
 * csvkit (http://csvkit.readthedocs.org)
 * Regex 101 (https://regex101.com)
