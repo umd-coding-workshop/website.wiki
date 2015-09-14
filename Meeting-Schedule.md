@@ -3,9 +3,8 @@ The Workshop meets every Monday at 3pm in McKeldin B0228.
 ## Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Monday, September 7, 2015 | | | Labor Day: No Meeting
 Monday, September 14, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/115)
-Monday, September 21, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
+Monday, September 21, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/116)
 Monday, September 28, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
 Monday, October 5, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
 Monday, October 12, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda TBA]
@@ -96,3 +95,4 @@ Monday, August 10, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/
 Monday, August 17, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
 Monday, August 24, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
 Monday, August 31, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/114)
+Monday, September 7, 2015 | Labor Day -- No Meeting
