@@ -11,8 +11,6 @@ Add your thoughts below for the next meeting.  We'll discuss strategies and try 
 * splitting multi-value fields into separate columns (for instance number+street+city+state+code)
 * detecting wrong formats on fields (for instance, barcodes that are too short or long)
 
-Here's some messy csv data with returns within the cell data (see [accession_inventory column](https://docs.google.com/spreadsheets/d/1gVpvjZfPp4_6oTo9ZKxgSG3zk2mAcgK_fNxk-dbhN8U/edit#gid=0))
-
 #### Links to utilities and software helpful in solving these problems
 
 [Please add your favorite tool below!]
