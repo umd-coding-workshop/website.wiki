@@ -5,7 +5,28 @@ Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, December 21, 2015 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/129)
 Monday, December 28, 2015 | | | Winter Break: No Meeting
-Monday, January 4, 2016 | TBD | TBD | 2016 Kickoff Meeting? -- TBD
+Monday, January 4, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, January 11, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, January 18, 2016 | | | MLK Day -- no meeting.
+Monday, January 25, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, February 1, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, February 8, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, February 15, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, February 22, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, February 29, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, March 7, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, March 14, 2016 | | | Spring Break -- no meeting.
+Monday, March 21, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, March 28, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, April 4, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, April 11, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, April 18, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, April 25, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, May 2, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, May 9, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, May 16, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, May 23, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, May 30, 2016 | | | Memorial Day -- no meeting.
 
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
 
