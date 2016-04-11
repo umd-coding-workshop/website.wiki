@@ -5,7 +5,7 @@ Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, March 28, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/138)
 Monday, April 4, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/139)
-Monday, April 11, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, April 11, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/140)
 Monday, April 18, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
 Monday, April 25, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
 Monday, May 2, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
