@@ -3,9 +3,7 @@ The Workshop meets every Monday at 3pm in McKeldin B0228.
 ## Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Monday, May 9, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/145)
-Monday, May 16, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/146)
-Monday, May 23, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda]
+Monday, May 23, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/147)
 Monday, May 30, 2016 | | | Memorial Day -- no meeting.
 
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
@@ -119,3 +117,5 @@ Monday, April 11, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/u
 Monday, April 18, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/141)
 Monday, April 25, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/143)
 Monday, May 2, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/144)
+Monday, May 9, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/145)
+Monday, May 16, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/146)
