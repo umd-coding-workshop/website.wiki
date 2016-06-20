@@ -3,13 +3,12 @@ The Workshop meets every Monday at 3pm in McKeldin B0228.
 ## Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Monday, June 13, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/149)
-Monday, June 20, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/150)
-Monday, June 27, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/151)
+Monday, June 20, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/149)
+Monday, June 27, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/150)
 Monday, July 4, 2016 |  |  | Independence Day -- no meeting.
-Monday, July 11, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/152)
-Monday, July 18, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/153)
-Monday, July 25, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/154)
+Monday, July 11, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/151)
+Monday, July 18, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/152)
+Monday, July 25, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/153)
 Monday, August 1, 2016 | 3:00-4:00pm | MCK B0228 | TBD
 Monday, August 8, 2016 | 3:00-4:00pm | MCK B0228 | TBD
 Monday, August 15, 2016 | 3:00-4:00pm | MCK B0228 | TBD
@@ -133,3 +132,4 @@ Monday, May 9, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-
 Monday, May 16, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/146)
 Monday, May 23, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/147)
 Monday, May 30, 2016 | | | Memorial Day -- no meeting.
+Monday, June 13, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/148)
