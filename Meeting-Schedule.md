@@ -5,8 +5,8 @@ Date | Time | Location | Agenda
 --- | --- | --- | ---
 Monday, September 5, 2016 |  |  | Labor Day -- no meeting.
 Monday, September 12, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/157)
-Monday, September 19, 2016 | 3:00-4:00pm | MCK 6107 | [Bash Coding Workshop #2](https://github.com/umd-coding-workshop/website/issues/158); see [Workshop Materials](https://github.com/umd-coding-workshop/workshops)
-Monday, September 26, 2016 | 3:00-4:00pm | MCK 6107 | [Bash Coding Workshop #3](https://github.com/umd-coding-workshop/website/issues/159); see [Workshop Materials](https://github.com/umd-coding-workshop/workshops)
+Monday, September 19, 2016 | 3:00-4:00pm | MCK 6107 | [Bash Coding Workshop #2](https://github.com/umd-coding-workshop/website/issues/158); also see the [workshop materials](https://github.com/umd-coding-workshop/workshops)
+Monday, September 26, 2016 | 3:00-4:00pm | MCK 6107 | [Bash Coding Workshop #3](https://github.com/umd-coding-workshop/website/issues/159); also see the [workshop materials](https://github.com/umd-coding-workshop/workshops)
 Monday, October 3, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
 Monday, October 10, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
 Monday, October 17, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
