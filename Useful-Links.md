@@ -54,7 +54,6 @@ I keep getting confused between Python version. Codeacademy is using Python 2.7 
 [Success in Introductory Programming](http://computinged.wordpress.com/2013/08/05/success-in-introductory-programming-what-works/)      
 [Longer Version of the Above](https://dl.dropboxusercontent.com/u/2635522/Success-at-introCS-SUBMITTED.pdf)
 
-
 ### Why code, librarians and coding, success stories   
 
 ["Librarians and Code Year" *Reference & User Services Quarterly*](https://bit.ly/1bDjVL5)   
@@ -62,3 +61,4 @@ I keep getting confused between Python version. Codeacademy is using Python 2.7 
 ["Cracking the Code: Librarians Acquiring Essential Coding Skills" *The Digital Shift*](http://www.thedigitalshift.com/2013/03/software/cracking-the-code/)   
 ["Cracking the Code" *Library Journal*](http://bit.ly/1bGI3w5)   
 ["Why Librarians Should Learn Python"](http://andromedayelton.com/blog/2012/08/28/why-should-librarians-learn-python-a-better-answer)
+[Confronting the Myths of Coding and Library School](https://hacklibraryschool.com/2016/10/03/confronting-the-myths-of-coding-and-librarianship/)
