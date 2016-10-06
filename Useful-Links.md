@@ -56,9 +56,10 @@ I keep getting confused between Python version. Codeacademy is using Python 2.7 
 
 ### Why code, librarians and coding, success stories   
 
-["Librarians and Code Year" *Reference & User Services Quarterly*](https://bit.ly/1bDjVL5)   
-["2012: The Year Code Broke" *Public Libraries Online*](http://publiclibrariesonline.org/2012/10/2012-the-year-code-broke)   
-["Cracking the Code: Librarians Acquiring Essential Coding Skills" *The Digital Shift*](http://www.thedigitalshift.com/2013/03/software/cracking-the-code/)   
-["Cracking the Code" *Library Journal*](http://bit.ly/1bGI3w5)   
-["Why Librarians Should Learn Python"](http://andromedayelton.com/blog/2012/08/28/why-should-librarians-learn-python-a-better-answer)
-[Confronting the Myths of Coding and Library School](https://hacklibraryschool.com/2016/10/03/confronting-the-myths-of-coding-and-librarianship/)
+["Librarians and Code Year" *Reference & User Services Quarterly*](https://bit.ly/1bDjVL5)<br />
+["2012: The Year Code Broke" *Public Libraries Online*](http://publiclibrariesonline.org/2012/10/2012-the-year-code-broke)<br />
+["Cracking the Code: Librarians Acquiring Essential Coding Skills" *The Digital Shift*](http://www.thedigitalshift.com/2013/03/software/cracking-the-code/)<br />
+["Cracking the Code" *Library Journal*](http://bit.ly/1bGI3w5)<br />
+["Why Librarians Should Learn Python"](http://andromedayelton.com/blog/2012/08/28/why-should-librarians-learn-python-a-better-answer)<br />
+["Confronting the Myths of Coding and Library School"](https://hacklibraryschool.com/2016/10/03/confronting-the-myths-of-coding-and-librarianship/)
+
