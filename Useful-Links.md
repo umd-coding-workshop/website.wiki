@@ -5,6 +5,8 @@ The following are links that may be useful to workshop participants.
 [Github for the group](https://github.com/organizations/umd-coding-workshop)  
 [Python track in CodeAcademy](http://www.codecademy.com/tracks/python)
 
+### Coding for Librarians
+[Library Carpentry Data & Coding Tutorials](http://librarycarpentry.github.io/)
 ### Code Academy
 
 [CodeAcademy](http://www.codecademy.com)  
