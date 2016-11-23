@@ -3,13 +3,8 @@ The Workshop meets every Monday at 3pm in McKeldin B0228.
 ## Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Monday, October 17, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/162)
-Monday, October 24, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/163)
-Monday, October 31, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/164)
-Monday, November 7, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, November 14, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, November 21, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, November 28, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, November 21, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/167)
+Monday, November 28, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/168)
 Monday, December 5, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
 Monday, December 12, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
 Monday, December 19, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
@@ -148,3 +143,8 @@ Monday, September 19, 2016 | 3:00-4:00pm | MCK 6107 | [Bash Coding Workshop #2](
 Monday, September 26, 2016 | 3:00-4:00pm | MCK 6107 | [Bash Coding Workshop #3](https://github.com/umd-coding-workshop/website/issues/159); also see the [workshop materials](https://github.com/umd-coding-workshop/workshops)
 Monday, October 3, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/160)
 Monday, October 10, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/161)
+Monday, October 17, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/162)
+Monday, October 24, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/163)
+Monday, October 31, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/164)
+Monday, November 7, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/165)
+Monday, November 14, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/166)
