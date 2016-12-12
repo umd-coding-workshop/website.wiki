@@ -3,9 +3,8 @@ The Workshop meets every Monday at 3pm in McKeldin B0228.
 ## Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Monday, December 5, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/169)
-Monday, December 12, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
-Monday, December 19, 2016 | 3:00-4:00pm | MCK B0228 | Agenda TBD
+Monday, December 12, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/170)
+Monday, December 19, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/171)
 Monday, December 26, 2016 | 3:00-4:00pm | MCK B0228 | Winter Break -- no meeting.
 
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
@@ -148,3 +147,4 @@ Monday, November 7, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com
 Monday, November 14, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/166)
 Monday, November 21, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/167)
 Monday, November 28, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/168)
+Monday, December 5, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/169)
