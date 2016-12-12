@@ -7,6 +7,32 @@ Monday, December 12, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.co
 Monday, December 19, 2016 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/171)
 Monday, December 26, 2016 | 3:00-4:00pm | MCK B0228 | Winter Break -- no meeting.
 
+### Spring 2017
+Date | Time | Location | Agenda
+--- | --- | --- | ---
+Monday, January 2, 2017 | 3:00-4:00pm | MCK B0228 | New Year's Day (observed) -- no meeting.
+Monday, January 9, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, January 16, 2017 | 3:00-4:00pm | MCK B0228 | MLK Day -- no meeting.
+Monday, January 23, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, January 30, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, February 6, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, February 13, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, February 20, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, February 27, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, March 6, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, March 13, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, March 20, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, March 27, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, April 3, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, April 10, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, April 17, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, April 24, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, May 1, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, May 8, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, May 15, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, May 22, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, May 29, 2017 | 3:00-4:00pm | MCK B0228 | Memorial Day -- no meeting.
+
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
 
 1. [Download a calendar snapshot to your personal calendar](https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics).
