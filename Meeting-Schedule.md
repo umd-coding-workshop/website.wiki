@@ -6,7 +6,7 @@ Date | Time | Location | Agenda
 Monday, January 2, 2017 | 3:00-4:00pm | MCK B0228 | New Year's Day (observed) -- no meeting.
 Monday, January 9, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/172)
 Monday, January 16, 2017 | 3:00-4:00pm | MCK B0228 | MLK Day -- no meeting.
-Monday, January 23, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, January 23, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/173)
 Monday, January 30, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
 Monday, February 6, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
 Monday, February 13, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
