@@ -170,3 +170,22 @@ Monday, December 26, 2016 | 3:00-4:00pm | MCK B0228 | Winter Break -- no meeting
 Monday, January 2, 2017 | 3:00-4:00pm | MCK B0228 | New Year's Day (observed) -- no meeting.
 Monday, January 9, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/172)
 Monday, January 16, 2017 | 3:00-4:00pm | MCK B0228 | MLK Day -- no meeting.
+Monday, January 23, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/173)
+Monday, January 30, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/174)
+Monday, February 6, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/175)
+Monday, February 13, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, February 20, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, February 27, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, March 6, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, March 13, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, March 20, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, March 27, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, April 3, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, April 10, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, April 17, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, April 24, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, May 1, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, May 8, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, May 15, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, May 22, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
+Monday, May 29, 2017 | 3:00-4:00pm | MCK B0228 | Memorial Day -- no meeting.
