@@ -1,4 +1,4 @@
-The Workshop meets every Wednesday from 3:00-4:30 in McKeldin B0228.
+The Workshop meets every Wednesday from 3:30-4:30 in McKeldin B0228.
 
 ## Upcoming Meetings
 Date | Time | Location | Agenda
