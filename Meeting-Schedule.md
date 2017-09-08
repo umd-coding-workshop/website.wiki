@@ -3,20 +3,21 @@ The Workshop meets every Monday at 3pm in McKeldin B0228.
 ## Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Monday, June 5, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/179)
-Monday, June 12, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/180)
-Monday, June 19, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/181)
-Monday, June 26, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/182)
-Monday, July 3, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/183)
-Monday, July 10, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/184)
-Monday, July 17, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/185)
-Monday, July 24, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/186)
-Monday, July 31, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/187)
-Monday, August 7, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/188)
-Monday, August 14, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/189)
-Monday, August 21, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/190)
-Monday, August 28, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/191)
-
+Wednesday, September 13, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, September 20, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, September 27, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, October 4, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, October 11, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, October 18, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, October 25, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, November 1, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, November 8, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, November 15, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, November 22, 2017 | 3:00-4:00pm | MCK B0228 | Thanksgiving -- No meeting.
+Wednesday, November 29, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, December 6, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, December 13, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, December 20, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
 
@@ -184,3 +185,16 @@ Monday, May 8, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
 Monday, May 15, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
 Monday, May 22, 2017 | 3:00-4:00pm | MCK B0228 | Agenda
 Monday, May 29, 2017 | 3:00-4:00pm | MCK B0228 | Memorial Day -- no meeting.
+Monday, June 5, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/179)
+Monday, June 12, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/180)
+Monday, June 19, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/181)
+Monday, June 26, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/182)
+Monday, July 3, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/183)
+Monday, July 10, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/184)
+Monday, July 17, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/185)
+Monday, July 24, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/186)
+Monday, July 31, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/187)
+Monday, August 7, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/188)
+Monday, August 14, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/189)
+Monday, August 21, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/190)
+Monday, August 28, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/191)
