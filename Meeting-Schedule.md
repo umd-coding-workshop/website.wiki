@@ -4,7 +4,7 @@ The Workshop meets every Wednesday from 3:00-4:00 in McKeldin B0228.
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Wednesday, September 13, 2017 | 3:30-4:30pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/192)
-Wednesday, September 20, 2017 | 3:00-4:00pm (note time change) | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, September 20, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Wednesday, September 27, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Wednesday, October 4, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Wednesday, October 11, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
