@@ -13,7 +13,7 @@ Wednesday, October 25, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.
 Wednesday, November 1, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/199)
 Wednesday, November 8, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/200)
 Wednesday, November 15, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/201)
-Wednesday, November 22, 2017 | 3:00-4:00pm | MCK B0228 | Thanksgiving -- No meeting.
+Wednesday, November 22, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/202)
 Wednesday, November 29, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Wednesday, December 6, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Wednesday, December 13, 2017 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
