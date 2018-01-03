@@ -27,9 +27,9 @@ Wednesday, May 23, 2017 | 3:30-4:30pm | MCK B0228 | [Agenda](https://github.com/
 
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
 
-1. [Download a calendar snapshot to your personal calendar](https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics).
+1. [Download a calendar snapshot to your personal calendar](https://calendar.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/public/basic.ics).
 
-2. Subscribe to the group calendar by copying this URL into the calendar subscription feature of your calendar client (the precise steps depend on which client you are using): `https://www.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/private-c92bf77c719b31dcd60bde4ca75ebb1a/basic.ics`
+2. Subscribe to the group calendar by copying this URL into the calendar subscription feature of your calendar client (the precise steps depend on which client you are using): `https://calendar.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/public/basic.ics`
 
 ## Past Meetings
 Date | Time | Location | Agenda
