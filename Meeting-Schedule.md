@@ -4,8 +4,8 @@ The Workshop meets every Wednesday from 3:00-4:00 in McKeldin B0228.
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Wednesday, March 14, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/216)
-Wednesday, March 21, 2018 | 3:00-4:30pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-Wednesday, March 28, 2018 | 3:00-4:30pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, March 21, 2018 | 3:00-4:30pm | MCK B0228 | Canceled due to snow day.
+Wednesday, March 28, 2018 | 3:00-4:30pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/217)
 Wednesday, April 4, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Wednesday, April 11, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Wednesday, April 18, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
