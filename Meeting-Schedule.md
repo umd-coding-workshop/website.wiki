@@ -1,4 +1,4 @@
-The Workshop meets every Wednesday from 3:00-4:00 in McKeldin B0228.
+The Workshop meets every Wednesday from 3:00-4:00 in McKeldin B0228.  You can also download a [Google calendar of the summer 2018 schedule](https://calendar.google.com/event?action=TEMPLATE&tmeid=NXJxNnVibmhsZTJvdXM3dWJvbDR1NTY5bHBfMjAxODA1MzBUMTkwMDAwWiBlb3I1b3Rlb2RncTc4dW84OGtkYXFvMWg1a0Bn&tmsrc=eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com&scp=ALL)
 
 ## Upcoming Meetings
 Date | Time | Location | Agenda
