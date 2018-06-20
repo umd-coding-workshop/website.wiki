@@ -7,7 +7,7 @@ Wednesday, May 30, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/
 Wednesday, June 6, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/226)
 Wednesday, June 13, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/227)
 Wednesday, June 20, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/228)
-Wednesday, June 27, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, June 27, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/229)
 Wednesday, July 4, 2018 |  |  | Canceled due to July 4 holiday
 Wednesday, July 11, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Wednesday, July 18, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
