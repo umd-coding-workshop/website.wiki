@@ -1,10 +1,8 @@
-The Workshop meets every Wednesday from 3:00-4:00 in McKeldin B0228.  You can also download a [Google calendar of the summer 2018 schedule](https://calendar.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/public/basic.ics) to add to your own calendar, or [view the schedule online](https://calendar.google.com/calendar/embed?src=eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com&ctz=America%2FNew_York).
+The Workshop meets every Friday from 3:00-4:00 in McKeldin B0228.  You can also download a [Google calendar of the summer 2018 schedule](https://calendar.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/public/basic.ics) to add to your own calendar, or [view the schedule online](https://calendar.google.com/calendar/embed?src=eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com&ctz=America%2FNew_York).
 
 ## Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Wednesday, August 29, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/237)
-Wednesday, September 5, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/238)
 Wednesday, September 12, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/239)
 Wednesday, September 19, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Wednesday, September 26, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
@@ -247,5 +245,7 @@ Wednesday, July 18, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com
 Wednesday, July 25, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/232)
 Wednesday, August 1, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/233)
 Wednesday, August 8, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/234)
-Wednesday, August 15, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-Wednesday, August 22, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Wednesday, August 15, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/235)
+Wednesday, August 22, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/236)
+Wednesday, August 29, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/237)
+Wednesday, September 5, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/238)
