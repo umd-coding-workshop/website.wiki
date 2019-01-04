@@ -1,4 +1,4 @@
-The Workshop meets every Friday from 3:00-4:00 in McKeldin B0228.  You can also download a [Google calendar of the fall 2018 schedule](https://calendar.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/public/basic.ics) to add to your own calendar, or [view the schedule online](https://calendar.google.com/calendar/embed?src=eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com&ctz=America%2FNew_York).
+The Workshop meets every Friday from 3:00-4:00, normally in McKeldin B0228.  You can also download a [Google calendar of the spring 2019 schedule](https://calendar.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/public/basic.ics) to add to your own calendar, or [view the schedule online](https://calendar.google.com/calendar/embed?src=eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com&ctz=America%2FNew_York).
 
 ## Upcoming Meetings
 Date | Time | Location | Agenda
