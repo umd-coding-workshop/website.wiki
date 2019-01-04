@@ -3,22 +3,17 @@ The Workshop meets every Friday from 3:00-4:00 in McKeldin B0228.  You can also 
 ## Upcoming Meetings
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Friday, September 14, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/239)
-Friday, September 21, 2018 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/240)
-Friday, September 28, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/241)
-Friday, October 5, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/242)
-Friday, October 12, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/243)
-Friday, October 19, 2018 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/244)
-Friday, October 26, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/245)
-Friday, November 2, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/246)
-Friday, November 9, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-Friday, November 16, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-Friday, November 23, 2018 |  |  | Thanksgiving Break -- no meeting
-Friday, November 30, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-Friday, December 7, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-Friday, December 14, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-Friday, December 21, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-
+Friday, January 4, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, January 11, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, January 18, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, January 25, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, February 1, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, February 8, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, February 15, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, February 22, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, March, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, March, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, March, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
 
 1. [Download a calendar snapshot to your personal calendar](https://calendar.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/public/basic.ics).
@@ -249,3 +244,18 @@ Wednesday, August 15, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.c
 Wednesday, August 22, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/236)
 Wednesday, August 29, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/237)
 Wednesday, September 5, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/238)
+Friday, September 14, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/239)
+Friday, September 21, 2018 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/240)
+Friday, September 28, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/241)
+Friday, October 5, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/242)
+Friday, October 12, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/243)
+Friday, October 19, 2018 | 3:00-4:00pm | TBA | [Agenda](https://github.com/umd-coding-workshop/website/issues/244)
+Friday, October 26, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/245)
+Friday, November 2, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/246)
+Friday, November 9, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, November 16, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, November 23, 2018 |  |  | Thanksgiving Break -- no meeting
+Friday, November 30, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, December 7, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, December 14, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, December 21, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
