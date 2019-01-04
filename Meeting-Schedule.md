@@ -4,8 +4,8 @@ The Workshop meets every Friday from 3:00-4:00 in McKeldin B0228.  You can also 
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Friday, January 4, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/252)
-Friday, January 11, 2018 | 3:00-4:00pm | MCK B0135 | [Agenda](https://github.com/umd-coding-workshop/website/issues/253)
-Friday, January 18, 2018 | 3:00-4:00pm | MCK B0135 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, January 11, 2018 | 3:00-4:00pm | MCK 2234 | [Agenda](https://github.com/umd-coding-workshop/website/issues/253)
+Friday, January 18, 2018 | 3:00-4:00pm | MCK 7121 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Friday, January 25, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Friday, February 1, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Friday, February 8, 2018 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
