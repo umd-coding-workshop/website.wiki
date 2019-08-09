@@ -5,16 +5,16 @@ Date | Time | Location | Agenda
 --- | --- | --- | ---
 Friday, May 31, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/268)
 Friday, June 7, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/269)
-Friday, June 14, 2019 | 3:00-4:00pm | MCK B0228 | Agenda
+Friday, June 14, 2019 | 3:00-4:00pm | MCK B0228 | 
 Friday, June 21, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/270)
-Friday, June 28, 2019 | 3:00-4:00pm | MCK B0228 | Agenda
-Friday, July 5, 2019 | 3:00-4:00pm | MCK B0228 | Agenda
+Friday, June 28, 2019 | 3:00-4:00pm | MCK B0228 | 
+Friday, July 5, 2019 | 3:00-4:00pm | MCK B0228 | 
 Friday, July 12, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/271)
-Friday, July 19, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-Friday, July 26, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
-Friday, August 2, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, July 19, 2019 | 3:00-4:00pm | MCK B0228 | 
+Friday, July 26, 2019 | 3:00-4:00pm | MCK B0228 | 
+Friday, August 2, 2019 | 3:00-4:00pm | MCK B0228 | 
 Friday, August 9, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/272)
-Friday, August 16, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, August 16, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/273)
 Friday, August 23, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Friday, August 30, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 
