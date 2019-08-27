@@ -5,7 +5,7 @@ Date | Time | Location | Agenda
 --- | --- | --- | ---
 Friday, August 16, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/273)
 Friday, August 23, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/274)
-Friday, August 30, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, August 30, 2019 | 3:00-4:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/274)
 
 ## Fall 2019
 Date | Time | Location | Agenda
