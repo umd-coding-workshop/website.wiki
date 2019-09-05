@@ -1,5 +1,5 @@
 # UMD Libraries Coding Workshop 
-The Coding Workshop [meets Wednesdays from 2-3 pm](https://github.com/umd-coding-workshop/website/wiki/Meeting-Schedule), usually in McKeldin B0228 (DSS Conference Room).
+The Coding Workshop [meets Fridays from 2-3 pm](https://github.com/umd-coding-workshop/website/wiki/Meeting-Schedule), usually in McKeldin B0228 (DSS Conference Room).
 
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/umd-coding-workshop/website?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
