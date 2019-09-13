@@ -4,7 +4,7 @@ The Workshop meets every Friday from 2:00-3:00, normally in McKeldin B0228.  You
 Date | Time | Location | Agenda
 --- | --- | --- | ---
 Friday, September 6, 2019 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/276)
-Friday, September 13, 2019 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
+Friday, September 13, 2019 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/277)
 Friday, September 20, 2019 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Friday, September 27, 2019 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
 Friday, October 4, 2019 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/)
