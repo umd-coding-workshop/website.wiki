@@ -1,5 +1,11 @@
 The Workshop meets every Friday from 2:00-3:00, normally in McKeldin B0228.  You can also download a [Google calendar of the spring 2019 schedule](https://calendar.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/public/basic.ics) to add to your own calendar, or [view the schedule online](https://calendar.google.com/calendar/embed?src=eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com&ctz=America%2FNew_York).
 
+## Spring 2020
+Date | Time | Location | Agenda
+--- | --- | --- | ---
+Friday, January 10, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues)
+Friday, January 17, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues)
+
 ## Fall 2019
 Date | Time | Location | Agenda
 --- | --- | --- | ---
