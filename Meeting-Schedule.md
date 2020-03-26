@@ -13,7 +13,7 @@ Friday, February 21, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.co
 Friday, February 28, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/297)
 Friday, March 6, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/298)
 Friday, March 13, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/299)
-Wednesday, March 18, 2020 | 9:00am-5:00pm | MCK 6107| [Agenda](https://github.com/umd-coding-workshop/website/issues/295) -- NOTE THE CHANGED DAY/TIME (no meeting on Friday this week)
+Wednesday, March 18, 2020 |  | | CANCELED
 Friday, March 27, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues)
 Friday, April 3, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues)
 Friday, April 10, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues)
