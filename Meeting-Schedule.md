@@ -23,7 +23,7 @@ Friday, April 24, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) |
 Friday, May 1, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/304)
 Friday, May 8, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/305)
 Friday, May 15, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/93976461220?pwd=MlZicUhOWGQxVXBGZDFld3BuMmRTZz09) | [Agenda](https://github.com/umd-coding-workshop/website/issues/306)
-Friday, May 22, 2020 | 2:00-3:00pm | [Zoom]() | [Agenda](https://github.com/umd-coding-workshop/website/issues/307)
+Friday, May 22, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/91497172938?pwd=VThrd0trNHo5ZGZvbFZEeWFZM0phQT09) | [Agenda](https://github.com/umd-coding-workshop/website/issues/307)
 Friday, May 29, 2020 | 2:00-3:00pm | TBD | [Agenda](https://github.com/umd-coding-workshop/website/issues)
 
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
