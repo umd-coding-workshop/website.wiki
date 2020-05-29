@@ -1,30 +1,11 @@
 The Workshop meets every Friday from 2:00-3:00, normally in McKeldin B0228.  You can also download a [Google calendar of the spring 2019 schedule](https://calendar.google.com/calendar/ical/eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com/public/basic.ics) to add to your own calendar, or [view the schedule online](https://calendar.google.com/calendar/embed?src=eor5oteodgq78uo88kdaqo1h5k%40group.calendar.google.com&ctz=America%2FNew_York).
 
-## Spring 2020
+## Summer 2020
 Date | Time | Location | Agenda
 --- | --- | --- | ---
-Friday, January 10, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/289)
-Friday, January 17, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/290)
-Friday, January 24, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/291)
-Friday, January 31, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/292)
-Friday, February 7, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/293)
-Friday, February 14, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/294)
-Friday, February 21, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/296)
-Friday, February 28, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/297)
-Friday, March 6, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/298)
-Friday, March 13, 2020 | | | CANCELED
-Wednesday, March 18, 2020 | | | CANCELED
-Friday, March 27, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/299)
-Friday, April 3, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/300)
-Friday, April 10, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/301)
-Tuesday, April 14, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/295)
-Friday, April 17, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/302)
-Friday, April 24, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/303)
-Friday, May 1, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/304)
-Friday, May 8, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/305)
 Friday, May 15, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/93976461220?pwd=MlZicUhOWGQxVXBGZDFld3BuMmRTZz09) | [Agenda](https://github.com/umd-coding-workshop/website/issues/306)
 Friday, May 22, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/91497172938?pwd=VThrd0trNHo5ZGZvbFZEeWFZM0phQT09) | [Agenda](https://github.com/umd-coding-workshop/website/issues/307)
-Friday, May 29, 2020 | 2:00-3:00pm | TBD | [Agenda](https://github.com/umd-coding-workshop/website/issues)
+Friday, May 29, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/92392777765) | [Agenda][Agenda](https://github.com/umd-coding-workshop/website/issues/308)
 
 We have created a online calendar to make it easy to add our meetings to your calendar.  You can:
 
@@ -322,3 +303,24 @@ Friday, November 29, 2019 ||| THANKSGIVING -- no meeting |
 Friday, December 6, 2019 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/286)
 Friday, December 13, 2019 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/287)
 Friday, December 20, 2019 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/288)
+Friday, January 10, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/289)
+Friday, January 17, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/290)
+Friday, January 24, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/291)
+Friday, January 31, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/292)
+Friday, February 7, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/293)
+Friday, February 14, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/294)
+Friday, February 21, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/296)
+Friday, February 28, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/297)
+Friday, March 6, 2020 | 2:00-3:00pm | MCK B0228 | [Agenda](https://github.com/umd-coding-workshop/website/issues/298)
+Friday, March 13, 2020 | | | CANCELED
+Wednesday, March 18, 2020 | | | CANCELED
+Friday, March 27, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/299)
+Friday, April 3, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/300)
+Friday, April 10, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/301)
+Tuesday, April 14, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/295)
+Friday, April 17, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/302)
+Friday, April 24, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/303)
+Friday, May 1, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/304)
+Friday, May 8, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/759255620) | [Agenda](https://github.com/umd-coding-workshop/website/issues/305)
+Friday, May 15, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/93976461220?pwd=MlZicUhOWGQxVXBGZDFld3BuMmRTZz09) | [Agenda](https://github.com/umd-coding-workshop/website/issues/306)
+Friday, May 22, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/91497172938?pwd=VThrd0trNHo5ZGZvbFZEeWFZM0phQT09) | [Agenda](https://github.com/umd-coding-workshop/website/issues/307)
