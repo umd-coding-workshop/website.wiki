@@ -9,7 +9,8 @@ Friday, May 29, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/92392777765) |
 Friday, June 5, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/92392777765) | [Agenda](https://docs.google.com/document/d/1BbuJ6qaxZUB0TtT-p9ovszP7DSpkRQoRYnLXoh9QZmk)
 Friday, June 12, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/92392777765) | [Agenda](https://docs.google.com/document/d/1BbuJ6qaxZUB0TtT-p9ovszP7DSpkRQoRYnLXoh9QZmk)
 Friday, June 19, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/92392777765) | [Agenda](https://docs.google.com/document/d/1BbuJ6qaxZUB0TtT-p9ovszP7DSpkRQoRYnLXoh9QZmk)
-Friday, July 3, 2020 | Holiday | No Meeting | N/A
+Friday, June 26, 2020 | 2:00-3:00pm | Canceled (no attendees) | --
+Friday, July 3, 2020 | 2:00-3:00pm | Canceled (holiday) | --
 Friday, July 10, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/92392777765) | [Agenda](https://docs.google.com/document/d/1BbuJ6qaxZUB0TtT-p9ovszP7DSpkRQoRYnLXoh9QZmk)
 Friday, July 17, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/92392777765) | [Agenda](https://docs.google.com/document/d/1BbuJ6qaxZUB0TtT-p9ovszP7DSpkRQoRYnLXoh9QZmk)
 Friday, July 24, 2020 | 2:00-3:00pm | [Zoom](https://umd.zoom.us/j/92392777765) | [Agenda](https://docs.google.com/document/d/1BbuJ6qaxZUB0TtT-p9ovszP7DSpkRQoRYnLXoh9QZmk)
